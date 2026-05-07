@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Course</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Online Courses</h1>
+
+        <div class="button">
+            <button onclick="filterCourses('all')">All</button>
+            <button onclick="filterCourses('short')">Short Courses</button>
+            <button onclick="filterCourses('long')">Long Courses</button>
+        </div>
+
+        <div id="course-list" class="course-list">
+            <div class="course short">
+                <h2>Mathematics</h2>
+                <p>Duration: 2 weeks</p>
+                <p>Price: $99</p>
+            </div>
+            <div class="course long">
+                <h2>Physics</h2>
+                <p>Duration: 8 weeks</p>
+                <p>Price: $199</p>
+            </div>
+            <div class="course short">
+                <h2>Art</h2>
+                <p>Duration: 3 weeks</p>
+                <p>Price: $149</p>
+            </div>
+            <div class="course long">
+                <h2>Web Developer</h2>
+                <p>Duration: 10 weeks</p>
+                <p>Price: $299</p>
+            </div>
+        </div>          
+    </div>
+</body>
+</html>
